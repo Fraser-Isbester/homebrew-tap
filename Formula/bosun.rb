@@ -1,28 +1,28 @@
 class Bosun < Formula
   desc "Operational Kubernetes harness for fleets of clusters"
   homepage "https://github.com/Fraser-Isbester/homebrew-tap"
-  version "0.3.0"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Fraser-Isbester/homebrew-tap/releases/download/bosun-v0.3.0/bosun_Darwin_arm64.tar.gz"
-      sha256 "b25ddf41e9bfaac2b402f1b4dcfa0fc71a4ba514b645d6c05e9f071868d39493"
+      url "https://github.com/Fraser-Isbester/homebrew-tap/releases/download/bosun-v0.4.0/bosun_Darwin_arm64.tar.gz"
+      sha256 "6a8512f616cebbaa69d5c970e037c9f4bf97669a1a8ff9b7f7a123a77dc6d928"
     end
     on_intel do
-      url "https://github.com/Fraser-Isbester/homebrew-tap/releases/download/bosun-v0.3.0/bosun_Darwin_amd64.tar.gz"
-      sha256 "81c0b118b6dbfdd1c2e6b4256f1ae53864b4087e8922396af219e967f820eff6"
+      url "https://github.com/Fraser-Isbester/homebrew-tap/releases/download/bosun-v0.4.0/bosun_Darwin_amd64.tar.gz"
+      sha256 "5bab2c94d2acd34fa84b9fe18805bb3e2b6e112d3cf6f969157c6859924e6536"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Fraser-Isbester/homebrew-tap/releases/download/bosun-v0.3.0/bosun_Linux_arm64.tar.gz"
-      sha256 "10b89c89791a18a49d4e63ce9bfc2a3fc77f2e17f5210693fab7d573c764a2ba"
+      url "https://github.com/Fraser-Isbester/homebrew-tap/releases/download/bosun-v0.4.0/bosun_Linux_arm64.tar.gz"
+      sha256 "15fc41fdea23271798bf8a6193a1c304427610885155f4c9f4273f22cc6de88b"
     end
     on_intel do
-      url "https://github.com/Fraser-Isbester/homebrew-tap/releases/download/bosun-v0.3.0/bosun_Linux_amd64.tar.gz"
-      sha256 "a4bd24958ab0328ae8745e9cfa4a7bba0374449fb7aeb2e9513719cab63220eb"
+      url "https://github.com/Fraser-Isbester/homebrew-tap/releases/download/bosun-v0.4.0/bosun_Linux_amd64.tar.gz"
+      sha256 "b55899146b3e72b2ca8a1953e3ea920c47b4f2d7cc68289332a7a65835ca7b8e"
     end
   end
 
