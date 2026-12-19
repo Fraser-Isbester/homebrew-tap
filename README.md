@@ -1,18 +1,18 @@
-# Fraser-isbester Tap
+# Fraser Isbester's Homebrew Tap
 
-## How do I install these formulae?
+Official Homebrew tap for CLI tools by [Fraser Isbester](https://fraser.isbester.com).
 
-`brew install fraser-isbester/tap/<formula>`
+## Usage
 
-Or `brew tap fraser-isbester/tap` and then `brew install <formula>`.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "fraser-isbester/tap"
-brew "<formula>"
+```bash
+brew tap fraser-isbester/tap
 ```
 
-## Documentation
+### Available Packages
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+| Package | Description | Install |
+| :--- | :--- | :--- |
+| **tusk** | k9s-style terminal UI and rules daemon (`tuskd`) for PostgreSQL monitoring | `brew install --cask fraser-isbester/tap/tusk` |
+| **inferenced** | Local LLM inference gateway: meter, enforce, observe | `brew install --cask fraser-isbester/tap/inferenced` |
+
+Packages are published automatically via GitHub Actions and GoReleaser on each tagged release.
